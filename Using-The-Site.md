@@ -2,7 +2,7 @@
 
 # Contents of this page
 
- - [[Home|Home]]
+ - [[Home|Using-the-site#home]]
  - Game Listings
  - Game Creation
  - Gameplay
