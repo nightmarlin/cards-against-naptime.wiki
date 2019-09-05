@@ -4,12 +4,12 @@
 
  - [[Home|using-the-site#home]]
  - [[Game Listings|using-the-site#game-listings]]
- - [[Game Creation|#game-creation]]
- - Gameplay
- - User Profiles
- - Deck Creation
- - Deck Viewer
- - About and Legal
+ - [[Game Creation|using-the-site#game-creation]]
+ - [[Gameplay|using-the-site#gameplay]]
+ - [[User Profiles|using-the-site#user-profiles]]
+ - [[Deck Creation|using-the-site#deck-creation]]
+ - [[Deck Viewer|using-the-site#deck-viewer]]
+ - [[About and Legal|using-the-site#about-and-legal]]
 
 # Home
 
