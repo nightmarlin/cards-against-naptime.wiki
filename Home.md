@@ -6,7 +6,7 @@ This wiki contains the documentation for
 
  - [[Website usage|using-the-site]]
  - [[Bot usage|using-the-bot]]
- - [Submitting a bug report or feature request](#)
+ - [[Submitting a bug report or feature request|contributions]]
 
 ***
 
