@@ -4,7 +4,7 @@
 
 This wiki contains the documentation for
 
- - [[Website usage]|[using-the-site]]
+ - [[Website usage|using-the-site]]
  - [Bot usage](#)
  - [Submitting a bug report or feature request](#)
 
