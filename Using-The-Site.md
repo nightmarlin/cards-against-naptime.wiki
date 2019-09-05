@@ -2,9 +2,9 @@
 
 # Contents of this page
 
- - [[Home|Using-the-site#home]]
- - Game Listings
- - Game Creation
+ - [[Home|using-the-site#home]]
+ - [[Game Listings|using-the-site#game-listings]]
+ - [[Game Creation|#game-creation]]
  - Gameplay
  - User Profiles
  - Deck Creation
